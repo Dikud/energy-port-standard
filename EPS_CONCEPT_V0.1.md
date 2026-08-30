@@ -122,6 +122,20 @@ A real Energy Port will still require engineering for its location, power system
 
 The objective is to standardize repeatable boundaries, requirements and documentation so that each project does not begin from a blank sheet.
 
+### 6.1 Existing precedent: shore power
+
+Maritime electrical interoperability already has an important precedent.
+
+IEC/IEEE 80005-1 defines high-voltage shore connection systems used to supply ships with electrical power from shore. Its scope includes shore distribution, interface equipment, conversion equipment, ship distribution, and control, monitoring, interlocking and power-management systems. IEC/IEEE 80005-2 addresses monitoring and control data interfaces, while IEC 62613-1 defines requirements for high-voltage plugs, socket-outlets and ship couplers.
+
+This is **evidence that repeatable ship–shore electrical interfaces are technically meaningful**, but it is not evidence that EPS itself is solved.
+
+The existing standards are primarily built around **shore source → ship load**. EPS investigates **mobile generator → shore grid / local load**, where protection, synchronization, fault contribution, active/reactive control, grounding, metering, grid-code responsibility and operating authority may differ materially.
+
+Therefore the current technical task is to map existing requirements as **Reuse / Extend / Reverse / Replace / Unknown** rather than create a new interface from first principles.
+
+See [STANDARDS_LANDSCAPE.md](STANDARDS_LANDSCAPE.md).
+
 ## 7. Interoperability hypothesis
 
 The market-forming hypothesis is:
@@ -193,7 +207,7 @@ EPS v0.1 is not trying to produce:
 
 The immediate work should be:
 
-1. review existing adjacent standards;
+1. expand the adjacent-standards map and classify relevant requirements as Reuse / Extend / Reverse / Replace / Unknown;
 2. define Interface Boundary v0.1;
 3. collect real demand cases;
 4. map generator-side requirements;
@@ -216,3 +230,9 @@ Reviewers are encouraged to identify:
 - classification issues;
 - regulatory barriers;
 - real projects where the concept could be tested.
+
+## Primary references
+
+- IEC/IEEE 80005-1:2019 — https://webstore.iec.ch/en/publication/29485
+- IEC/IEEE 80005-2:2016 — https://standards.ieee.org/ieee/80005-2/5349/
+- IEC 62613-1:2019 — https://webstore.iec.ch/en/publication/59924
